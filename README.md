@@ -6,6 +6,15 @@ Análise de **60 milhões de registros** de bilheteria diária da ANCINE (2014 a
 
 ![Dashboard: aba Recuperação pós-pandemia](docs/img/dashboard_recuperacao.png)
 
+## In English
+
+Has Brazilian cinema recovered to pre-pandemic levels? 60 million rows of ANCINE daily box office data (2014 to September 2026), processed with DuckDB over Parquet, analyzed in pandas and published as a Dash dashboard (link above).
+
+- **Not yet.** 2025 attendance was 65% of 2019 (115 vs. 178 million tickets); January–September 2026 is at 77%.
+- **It is not a lack of screens:** screens (3,595 vs. 3,601) and sessions (4.39 vs. 4.40 million) are back. Attendance per session fell from 40 to 26 people (−34%).
+- **Concentration grew:** about two thirds of the loss sits in each year's 10 biggest films, and the 5 largest distributors went from 81% to 90% of attendance.
+- Two automated checks compare 720 dashboard figures with a stored baseline and 34 values with the notebook.
+
 ## O que descobri
 
 **Não voltou.** Em 2025, o cinema brasileiro teve **65% do público de 2019** (115 milhões de espectadores, contra 178 milhões). De janeiro a setembro de 2026, está em 77%, o primeiro avanço real desde 2023, mas ainda abaixo de qualquer ano entre 2014 e 2019.
